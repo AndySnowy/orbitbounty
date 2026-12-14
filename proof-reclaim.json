@@ -1,0 +1,12 @@
+{
+  "balance_id": "00000000ad7ef0471b0be0e525e7a51308b79e6d26f71b172ffdd6176dd72954d1b3f978",
+  "funding_tx": "16fa05b02053e2a86d7ed05ebbc1ee52334e97881011cd374ae3430ef1465a7a",
+  "amount_xlm": "10",
+  "sponsor": "GAAXX225IYZRXIA7OS4SSW2UMAQ3LPDRYGGYOCGYKK5L4QWGI562DDOI",
+  "worker": "GALM5AIBLQKNOT3K5PZGJZEV32OFQEYGHAUSBKWC6R7NEV7ITIYLQ6FJ",
+  "deadline_epoch": 1797268367,
+  "description_sha256": "ecab7c7b6cdc0e4d128b34d452eb30618dfcca3521134396b00a855e48a834c4",
+  "reclaim_tx": "a5ef882c39353f653017b3fb05dd69e985306a10688ec3ed335e0bb79b67cf3b",
+  "reclaimer": "GAAXX225IYZRXIA7OS4SSW2UMAQ3LPDRYGGYOCGYKK5L4QWGI562DDOI",
+  "note": "sponsor reclaim after deadline; early reclaim rejected on-chain"
+}
